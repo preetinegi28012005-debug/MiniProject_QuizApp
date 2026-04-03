@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App</title>
+    <!-- CSS link -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <h2>🤗Welcome Dear Ones!</h2>
+            <p>This is a <b>Fun Quiz</b> to see <b>How well you know me?</b> So let’s get started! But first, make sure to read the Rules.</p>
+            <p><b>✨Rules of the Quiz✨</b></p>
+            <ul style="text-align:left;">
+                <li>You’ll get a total of <b>10 questions</b>.</li>
+                <li>You have only <b>1 minute</b> to complete them.</li>
+                <li>You can attempt the quiz <b>just once</b>, so give it your best!</li>
+            </ul>
+            <input type="text" id="username" placeholder="Enter Your Name" style=text-align:center;">
+            <br>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+            <div id="timer">Time Left: 60s</div>
+            <div id="quiz"></div>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="hidden">
+            <h2>Quiz Finished✅</h2>
+            <p id="score"></p>
+            <div id="answers"></div>
+        </div>
+    </div>
+
+    <!-- JS link -->
+    <script src="script.js"></script>
+</body>
+
+</html>
